@@ -1,0 +1,13 @@
+{
+  "description": "关系类型受控词表。只建立有证据支持的关系；共现/综述转述/推测不是直接证据。",
+  "relation_types": [
+    {"id": "uses", "label": "使用/采用", "note": "subject 使用 target(方法/材料/数据)"},
+    {"id": "compares", "label": "比较", "note": "subject 与 target 比较"},
+    {"id": "outperforms", "label": "优于", "note": "subject 在指标上优于 target, 需指标+条件"},
+    {"id": "supports", "label": "支持", "note": "subject 支持 target(结论/假设)"},
+    {"id": "contradicts", "label": "矛盾", "note": "subject 与 target 冲突, 需两处原文"},
+    {"id": "evaluates", "label": "评估", "note": "subject 在 target 上评估"},
+    {"id": "measures", "label": "测量", "note": "subject 测量 target(指标)"},
+    {"id": "related_to", "label": "相关", "note": "弱相关, 非因果, 需注明证据强度"}
+  ]
+}

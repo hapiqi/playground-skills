@@ -1,0 +1,35 @@
+{
+  "_note": "以下为最小示例图谱（synthetic example），用于说明节点/边/对齐/查询的字段接口，不是任何正式案例的答案。source_id/paragraph_id/quote 为示意值。",
+  "case_id": "example-kg",
+  "papers": [
+    {"source_id": "10.0000/paper1", "title": "示例论文一（示例）", "authors": ["作者A"], "doi": "10.0000/paper1"},
+    {"source_id": "10.0000/paper2", "title": "示例论文二（示例）", "authors": ["作者B"], "doi": "10.0000/paper2"}
+  ],
+  "nodes": [
+    {"node_id": "n001", "entity_type": "material", "label": "liquid silver", "aliases": ["液态银", "molten Ag"],
+     "mentions": [{"source_id": "10.0000/paper1", "paragraph_id": "p1-3", "quote": "liquid silver near its melting point"}]},
+    {"node_id": "n002", "entity_type": "method", "label": "molecular dynamics", "aliases": ["MD"],
+     "mentions": [{"source_id": "10.0000/paper1", "paragraph_id": "p1-4", "quote": "We simulated ... molecular dynamics"}]},
+    {"node_id": "n003", "entity_type": "metric", "label": "self-diffusion coefficient", "aliases": ["D"],
+     "mentions": [{"source_id": "10.0000/paper1", "paragraph_id": "p1-5", "quote": "the self-diffusion coefficient is 2.1e-9 m2/s"}]},
+    {"node_id": "n004", "entity_type": "method", "label": "molecular dynamics (paper2 独立实例)", "aliases": ["MD"],
+     "mentions": [{"source_id": "10.0000/paper2", "paragraph_id": "p2-2", "quote": "classical molecular dynamics at 300 K"}]}
+  ],
+  "edges": [
+    {"edge_id": "e001", "source": "n001", "target": "n003", "relation": "measures", "condition": "1300 K",
+     "strength": "direct", "evidence": {"source_id": "10.0000/paper1", "paragraph_id": "p1-5", "quote": "self-diffusion coefficient is 2.1e-9 m2/s at 1300 K"}},
+    {"edge_id": "e002", "source": "n002", "target": "n001", "relation": "uses", "condition": null,
+     "strength": "direct", "evidence": {"source_id": "10.0000/paper1", "paragraph_id": "p1-4", "quote": "molecular dynamics ... of liquid silver"}}
+  ],
+  "alignment": [
+    {"node_ids": ["n002", "n004"], "decision": "keep_separate",
+     "rationale": "两篇均用分子动力学，但样本/温度/势不同，不能判定为同一实例"}
+  ],
+  "queries": [
+    {"query": "液态银出现在哪篇？", "result_nodes": ["n001"], "result_edges": [], "evidence": ["p1-3 quote"], "status": "answered"},
+    {"query": "n001 的邻居？", "result_nodes": ["n002", "n003"], "result_edges": ["e001", "e002"], "evidence": ["e001", "e002"], "status": "answered"},
+    {"query": "uses 关系有哪些？", "result_nodes": [], "result_edges": ["e002"], "evidence": ["e002"], "status": "answered"}
+  ],
+  "uncertainty": ["n002 与 n004 是否同一实例无法确定（示例）"],
+  "change_log": [{"step": "示例", "note": "示例图谱，非正式案例结果"}]
+}

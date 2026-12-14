@@ -1,0 +1,23 @@
+{
+  "case_id": "<case.json 的 case_id>",
+  "title": "<论文标题>",
+  "status": "success",
+  "status_reason": "",
+  "paper_card": {
+    "title": {"value": null, "anchor": null},
+    "authors": {"value": null, "anchor": null},
+    "affiliation": {"value": null, "anchor": null},
+    "research_question": {"value": null, "anchor": null},
+    "data": {"value": null, "anchor": null},
+    "methods": {"value": null, "anchor": null},
+    "main_findings": {"value": null, "anchor": null},
+    "limitations": {"value": null, "anchor": null},
+    "contribution": {"value": null, "anchor": null}
+  },
+  "sections": [],
+  "knowledge_points": [],
+  "evidence": [],
+  "uncertainty": [],
+  "sources": [],
+  "change_log": []
+}

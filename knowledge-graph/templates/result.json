@@ -1,0 +1,13 @@
+{
+  "case_id": "<case.json 的 case_id>",
+  "status": "success",
+  "status_reason": "",
+  "papers": [],
+  "nodes": [],
+  "edges": [],
+  "alignment": [],
+  "queries": [],
+  "uncertainty": [],
+  "sources": [],
+  "change_log": []
+}

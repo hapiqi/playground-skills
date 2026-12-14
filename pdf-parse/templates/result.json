@@ -1,0 +1,24 @@
+{
+  "case_id": "<case.json 的 case_id>",
+  "status": "success",
+  "status_reason": "",
+  "result": {
+    "summary": "",
+    "parsed_file": "parsed.md",
+    "blocks_file": "blocks.json",
+    "structure_file": "structure.json"
+  },
+  "metrics": {
+    "pages_total": 0,
+    "pages_with_blocks": 0,
+    "scanned_pages": 0,
+    "unreadable_pages": 0,
+    "blocks_total": 0,
+    "tables_total": 0,
+    "sections_total": 0
+  },
+  "evidence": [],
+  "uncertainty": [],
+  "sources": [],
+  "change_log": []
+}

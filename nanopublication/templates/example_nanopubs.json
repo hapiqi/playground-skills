@@ -1,0 +1,32 @@
+{
+  "_note": "以下 20 条断言为最小示例（synthetic example），用于说明字段接口与关系类型，不是任何正式案例的答案。锚点 block_id/page 为示意值。",
+  "source": {
+    "paper_title": "示例论文：液态银的自扩散系数（示例）",
+    "authors": ["示例作者 A", "示例作者 B"],
+    "year": 2024,
+    "doi": "10.0000/example",
+    "version": "example-v1"
+  },
+  "assertions": [
+    {"subject": "本研究", "predicate": "np:reports", "object": "液态银自扩散系数为 2.1×10⁻⁹ m²/s", "condition": "1300 K", "modality": "fact", "evidence": {"quote": "the self-diffusion coefficient is 2.1×10⁻⁹ m²/s at 1300 K", "anchor": "b001c0000", "page": 1, "evidence_type": "direct"}},
+    {"subject": "径向分布函数 g(r)", "predicate": "np:has_value", "object": "首峰 2.75 Å", "condition": "液态银", "modality": "fact", "evidence": {"quote": "The first RDF peak is at 2.75 Å", "anchor": "b001c0001", "page": 1, "evidence_type": "direct"}},
+    {"subject": "本研究", "predicate": "np:uses_method", "object": "分子动力学", "condition": null, "modality": "fact", "evidence": {"quote": "We simulated 4000 silver atoms", "anchor": "b001c0002", "page": 1, "evidence_type": "direct"}},
+    {"subject": "本研究", "predicate": "np:uses_method", "object": "嵌入原子势 (EAM)", "condition": null, "modality": "fact", "evidence": {"quote": "We used an embedded-atom method (EAM) potential", "anchor": "b001c0003", "page": 1, "evidence_type": "direct"}},
+    {"subject": "体系", "predicate": "np:contains", "object": "4000 个银原子", "condition": null, "modality": "fact", "evidence": {"quote": "We simulated 4000 silver atoms", "anchor": "b001c0002", "page": 1, "evidence_type": "direct"}},
+    {"subject": "模拟", "predicate": "np:has_value", "object": "时间步长 1 fs", "condition": null, "modality": "fact", "evidence": {"quote": "with a 1 fs timestep for 2 ns", "anchor": "b001c0004", "page": 1, "evidence_type": "direct"}},
+    {"subject": "模拟", "predicate": "np:has_value", "object": "时长 2 ns", "condition": null, "modality": "fact", "evidence": {"quote": "with a 1 fs timestep for 2 ns", "anchor": "b001c0004", "page": 1, "evidence_type": "direct"}},
+    {"subject": "模拟", "predicate": "np:has_value", "object": "温度 1300 K", "condition": null, "modality": "fact", "evidence": {"quote": "in an NVT ensemble at 1300 K", "anchor": "b001c0005", "page": 1, "evidence_type": "direct"}},
+    {"subject": "计算自扩散系数", "predicate": "np:defined_as", "object": "均方位移斜率的 1/6", "condition": "长时极限", "modality": "fact", "evidence": {"quote": "D = (1/6) lim d⟨|r(t)−r(0)|²⟩/dt", "anchor": "b001c0006", "page": 1, "evidence_type": "direct"}},
+    {"subject": "计算值 2.1×10⁻⁹ m²/s", "predicate": "np:compares_to", "object": "实验值 1.95×10⁻⁹ m²/s", "condition": "偏差 8%", "modality": "fact", "evidence": {"quote": "within 8% of the experimental value of 1.95×10⁻⁹ m²/s", "anchor": "b001c0007", "page": 1, "evidence_type": "direct"}},
+    {"subject": "EAM 势", "predicate": "np:affects", "object": "RDF 首峰位置（±0.1 Å）", "condition": "其他势可能偏移", "modality": "claim", "evidence": {"quote": "other potentials may shift the peak by up to 0.1 Å", "anchor": "b001c0008", "page": 1, "evidence_type": "direct"}},
+    {"subject": "有限尺寸效应", "predicate": "np:has_value", "object": "未系统检验", "condition": null, "modality": "fact", "evidence": {"quote": "Finite-size effects were not systematically checked", "anchor": "b001c0009", "page": 1, "evidence_type": "direct"}},
+    {"subject": "EAM 势", "predicate": "np:reports", "object": "在 8% 内复现液态银自扩散系数", "condition": "1300 K 平衡", "modality": "claim", "evidence": {"quote": "The EAM potential reproduces the measured diffusion coefficient ... to within 8%", "anchor": "b002c0000", "page": 2, "evidence_type": "direct"}},
+    {"subject": "首峰位置", "predicate": "np:correlates_with", "object": "短程序", "condition": null, "modality": "inference", "evidence": {"quote": "The RDF encodes short-range order in liquids", "anchor": "b001c0010", "page": 1, "evidence_type": "indirect"}},
+    {"subject": "截断", "predicate": "np:has_value", "object": "5.0 Å", "condition": null, "modality": "fact", "evidence": {"quote": "A cutoff of 5.0 Å was used", "anchor": "b001c0011", "page": 1, "evidence_type": "direct"}},
+    {"subject": "模拟系综", "predicate": "np:has_value", "object": "NVT", "condition": null, "modality": "fact", "evidence": {"quote": "in an NVT ensemble", "anchor": "b001c0005", "page": 1, "evidence_type": "direct"}},
+    {"subject": "液态银熔点附近", "predicate": "np:located_in", "object": "1300 K", "condition": null, "modality": "fact", "evidence": {"quote": "near its melting point", "anchor": "b001c0012", "page": 1, "evidence_type": "indirect"}},
+    {"subject": "前作", "predicate": "np:reports", "object": "液态银首峰 2.6–2.9 Å", "condition": null, "modality": "claim", "evidence": {"quote": "Prior work reported a first peak between 2.6 and 2.9 Å", "anchor": "b001c0013", "page": 1, "evidence_type": "direct"}},
+    {"subject": "本结果", "predicate": "np:compares_to", "object": "前作（一致）", "condition": null, "modality": "fact", "evidence": {"quote": "consistent with prior work", "anchor": "b001c0014", "page": 1, "evidence_type": "direct"}},
+    {"subject": "自扩散系数", "predicate": "np:measures", "object": "液态银扩散", "condition": "熔点附近", "modality": "inference", "evidence": {"quote": "the self-diffusion coefficient of liquid silver", "anchor": "b001c0015", "page": 1, "evidence_type": "indirect"}}
+  ]
+}

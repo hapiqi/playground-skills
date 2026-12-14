@@ -1,0 +1,15 @@
+{
+  "description": "断言关系类型受控词表（predicate）。断言三要素 subject-predicate-object 的 predicate 必须取自本表的 id 或 iri（两者同形，iri = 'np:' + id）。",
+  "predicates": [
+    {"id": "measures", "iri": "np:measures", "label": "测量/报告数值", "example": "银的自扩散系数 measures 2.1e-9 m^2/s", "direction": "subject 是实体/方法, object 是数值或观测量"},
+    {"id": "has_value", "iri": "np:has_value", "label": "具有属性值", "example": "RDF 首峰 has_value 2.75 Å", "direction": "subject 是量, object 是具体值(带单位)"},
+    {"id": "uses_method", "iri": "np:uses_method", "label": "采用方法", "example": "本研究 uses_method 分子动力学", "direction": "subject 是研究/对象, object 是方法"},
+    {"id": "compares_to", "iri": "np:compares_to", "label": "与…比较", "example": "计算值 compares_to 实验值(偏差 8%)", "direction": "subject 与 object 是同类的两个量"},
+    {"id": "correlates_with", "iri": "np:correlates_with", "label": "相关", "example": "A correlates_with B", "direction": "两变量相关(非因果)"},
+    {"id": "affects", "iri": "np:affects", "label": "影响/因果", "example": "EAM 势 affects 首峰位置", "direction": "subject 影响 object"},
+    {"id": "contains", "iri": "np:contains", "label": "包含", "example": "体系 contains 4000 个原子", "direction": "subject 包含 object 作为成分"},
+    {"id": "located_in", "iri": "np:located_in", "label": "位于", "example": "X located_in 温度 1300 K", "direction": "空间/条件定位"},
+    {"id": "defined_as", "iri": "np:defined_as", "label": "定义为", "example": "D defined_as 均方位移斜率/6", "direction": "术语定义"},
+    {"id": "reports", "iri": "np:reports", "label": "报告/陈述发现", "example": "论文 reports 首峰位于 2.75 Å", "direction": "subject 是来源, object 是发现"}
+  ]
+}
